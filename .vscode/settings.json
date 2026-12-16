@@ -1,5 +1,11 @@
 {
   "clangd.arguments": [
     "--query-driver=C:/MinGW/bin/g++.exe"
-  ]
+  ],
+  "code-runner.runInTerminal": true,
+  "code-runner.saveFileBeforeRun": true,
+  "code-runner.fileDirectoryAsCwd": true,
+  "code-runner.executorMap": {
+    "cpp": "g++ -g \"$fileName\" -o \"$fileNameWithoutExt.exe\"; if ($?) { & \".\\$fileNameWithoutExt.exe\" }"
+  }
 }
