@@ -38,12 +38,35 @@
 //     }
 //     return 0;
 // }
+// #include<iostream>
+// using namespace std;
+
+// int main(){
+//     char ch;
+//     cout<<"Enter character: ";
+//     cin>>ch;
+
+//     switch(ch){
+//         case 'a':
+//         case 'e':
+//         case 'i':
+//         case 'o':
+//         case 'u': 
+//             cout<<"Vowel"<< endl;
+//             break;
+//         default:
+//             cout<<"Consonant"<<endl;
+//             break;         
+//     }
+//     return 0;
+// }
+
 #include<iostream>
 using namespace std;
 
 int main(){
     char ch;
-    cout<<"Enter character: ";
+    cout<<"Enter ch"<<endl;
     cin>>ch;
 
     switch(ch){
@@ -51,12 +74,10 @@ int main(){
         case 'e':
         case 'i':
         case 'o':
-        case 'u': 
-            cout<<"Vowel"<< endl;
+        case 'u':cout<<"vowel"<<endl;
             break;
-        default:
-            cout<<"Consonant"<<endl;
-            break;         
+        default: cout<<"consonant"<<endl;
+            break;
     }
     return 0;
 }
